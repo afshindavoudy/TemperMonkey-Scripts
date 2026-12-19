@@ -5,7 +5,7 @@
 // @name:he      עיצוב כיווניות טקסט וגופנים ב-Claude
 // @name:ur      Claude کے متن کی سمت اور فونٹ کی ترتیب
 // @namespace    local.claudeai.persian
-// @version      1.0.0
+// @version      1.0.1
 // @description  Multilingual RTL/LTR layout, script-specific fonts, and customizable backgrounds for claude.ai.
 // @description:fa تنظیم جهت متن، فونت فارسی و رنگ پس‌زمینه در Claude.ai
 // @description:ar تخصيص اتجاه النص والخطوط وألوان الخلفية في Claude.ai
@@ -17,6 +17,8 @@
 // @connect      fonts.googleapis.com
 // @connect      fonts.gstatic.com
 // @license      MIT
+// @updateURL    https://raw.githubusercontent.com/afshindavoudy/TemperMonkey-Scripts/main/claude-ai-rtl.user.js
+// @downloadURL  https://raw.githubusercontent.com/afshindavoudy/TemperMonkey-Scripts/main/claude-ai-rtl.user.js
 // ==/UserScript==
 
 (() => {

@@ -5,7 +5,7 @@
 // @name:he      עיצוב כיווניות טקסט וגופנים ב-ChatGPT
 // @name:ur      ChatGPT کے متن کی سمت اور فونٹ کی ترتیب
 // @namespace    local.chatgpt.persian
-// @version      3.9.0
+// @version      3.9.1
 // @description  Multilingual RTL/LTR layout, script-specific fonts, and customizable backgrounds.
 // @description:fa تنظیم جهت متن، فونت فارسی و رنگ پس‌زمینه در ChatGPT
 // @description:ar تخصيص اتجاه النص والخطوط وألوان الخلفية في ChatGPT
@@ -17,6 +17,8 @@
 // @connect      fonts.googleapis.com
 // @connect      fonts.gstatic.com
 // @license      MIT
+// @updateURL    https://raw.githubusercontent.com/afshindavoudy/TemperMonkey-Scripts/main/chatgpt-rtl.user.js
+// @downloadURL  https://raw.githubusercontent.com/afshindavoudy/TemperMonkey-Scripts/main/chatgpt-rtl.user.js
 // ==/UserScript==
 
  (() => {

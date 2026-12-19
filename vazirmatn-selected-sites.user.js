@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Vazirmatn for Selected Websites
 // @namespace    local.persian.font
-// @version      1.3.0
+// @version      1.3.1
 // @description  Apply Vazirmatn to Persian text on selected websites, without touching icon fonts
 // @match        *://*/*
 // @run-at       document-start
@@ -9,6 +9,8 @@
 // @connect      fonts.googleapis.com
 // @connect      fonts.gstatic.com
 // @license      MIT
+// @updateURL    https://raw.githubusercontent.com/afshindavoudy/TemperMonkey-Scripts/main/vazirmatn-selected-sites.user.js
+// @downloadURL  https://raw.githubusercontent.com/afshindavoudy/TemperMonkey-Scripts/main/vazirmatn-selected-sites.user.js
 // ==/UserScript==
 
 (() => {
